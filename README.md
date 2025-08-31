@@ -1,2 +1,2 @@
 # HI-wonder-AI-assistant
-It is a Ai assistant made with hard cording in Android phone. 
+It is a Ai assistant car made with raspbery pi 3b+ 
